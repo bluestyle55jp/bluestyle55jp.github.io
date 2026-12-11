@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlueStyle</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; background: #eef3fb; color: #222; }
+  .wrap { max-width: 480px; margin: 0 auto; padding: 24px 16px 40px; }
+  h1 { font-size: 24px; text-align: center; margin: 8px 0 24px; }
+  h2.sec { font-size: 16px; color: #555; margin: 28px 4px 10px; }
+  .item { background: #fff; border-radius: 16px; padding: 18px; margin-bottom: 14px; box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+  .item h3 { font-size: 18px; margin: 0 0 6px; }
+  .item p { font-size: 14px; margin: 0 0 14px; color: #555; line-height: 1.5; }
+  .btn { display: block; text-align: center; padding: 12px; border-radius: 10px; color: #fff; text-decoration: none; font-weight: bold; }
+  .r { background: #bf0000; } .y { background: #ff0033; }
+  .p { background: #1e59b7; } .m { background: #e8a300; } .t { background: #1f6b4f; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 data-ja="ブルースタイル" data-en="BlueStyle"></h1>
+
+  <h2 class="sec" data-ja="ネットショップ" data-en="Online shops (Japan)"></h2>
+
+  <div class="item">
+    <h3 data-ja="ブルースタイル楽天市場店" data-en="BlueStyle Rakuten Store"></h3>
+    <a class="btn r" href="https://www.rakuten.co.jp/bluestyle/" data-ja="楽天市場店を見る" data-en="Visit store"></a>
+  </div>
+
+  <div class="item">
+    <h3 data-ja="ブルースタイルYahoo!店" data-en="BlueStyle Yahoo! Store"></h3>
+    <a class="btn y" href="https://store.shopping.yahoo.co.jp/bluestyle/" data-ja="Yahoo!店を見る" data-en="Visit store"></a>
+  </div>
+
+  <h2 class="sec" data-ja="アプリ" data-en="Apps"></h2>
+
+  <div class="item">
+    <h3 data-ja="ピタットパズル" data-en="Pitatto Puzzle"></h3>
+    <p data-ja="絵を入れ替えて、ぴたっと合体。自分の写真でも遊べるスライドパズル。" data-en="Swap pieces and watch them snap together. Play with your own photos too."></p>
+    <a class="btn p" href="https://play.google.com/store/apps/details?id=jp.co.blue_style.pitattopuzzle&referrer=utm_source%3Dlinkpage%26utm_medium%3Dsocial">Google Play</a>
+  </div>
+
+  <div class="item">
+    <h3 data-ja="ミツバチアート" data-en="Mitsubachi Art"></h3>
+    <p data-ja="ハチといっしょに、ドット絵をおかたづけ。" data-en="Clear the pixel art with busy bees!"></p>
+    <a class="btn m" href="https://play.google.com/store/apps/details?id=jp.co.blue_style.mitsubachiart&referrer=utm_source%3Dlinkpage%26utm_medium%3Dsocial">Google Play</a>
+  </div>
+
+  <div class="item">
+    <h3 data-ja="チュイル" data-en="Tuile"></h3>
+    <p data-ja="同じ牌を2つ選んで消していく、麻雀牌のペア合わせパズル。" data-en="Mahjong solitaire: match two identical tiles to clear them."></p>
+    <a class="btn t" href="https://play.google.com/store/apps/details?id=jp.co.blue_style.tuile&referrer=utm_source%3Dlinkpage%26utm_medium%3Dsocial">Google Play</a>
+  </div>
+</div>
+<script>
+  var ja = (navigator.language || "").toLowerCase().indexOf("ja") === 0;
+  document.documentElement.lang = ja ? "ja" : "en";
+  document.querySelectorAll("[data-ja]").forEach(function (el) {
+    el.textContent = ja ? el.getAttribute("data-ja") : el.getAttribute("data-en");
+  });
+</script>
+</body>
+</html>
