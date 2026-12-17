@@ -22,6 +22,7 @@
 <div class="wrap">
   <h1 data-ja="ブルースタイル" data-en="BlueStyle"></h1>
 
+  <div id="shops">
   <h2 class="sec" data-ja="ネットショップ" data-en="Online shops (Japan)"></h2>
 
   <div class="item">
@@ -32,6 +33,7 @@
   <div class="item">
     <h3 data-ja="ブルースタイルYahoo!店" data-en="BlueStyle Yahoo! Store"></h3>
     <a class="btn y" target="_blank" rel="noopener" href="https://store.shopping.yahoo.co.jp/bluestyle/" data-ja="Yahoo!店を見る" data-en="Visit store"></a>
+  </div>
   </div>
 
   <h2 class="sec" data-ja="アプリ" data-en="Apps"></h2>
@@ -63,6 +65,7 @@
 <script>
   var ja = (navigator.language || "").toLowerCase().indexOf("ja") === 0;
   document.documentElement.lang = ja ? "ja" : "en";
+  if (!ja) document.getElementById("shops").style.display = "none";
   document.querySelectorAll("[data-ja]").forEach(function (el) {
     el.textContent = ja ? el.getAttribute("data-ja") : el.getAttribute("data-en");
   });
