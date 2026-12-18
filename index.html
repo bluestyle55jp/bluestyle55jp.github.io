@@ -20,6 +20,7 @@
 </head>
 <body>
 <div class="wrap">
+  <div id="sw" style="text-align:right;font-size:13px;"></div>
   <h1 data-ja="ブルースタイル" data-en="BlueStyle"></h1>
 
   <div id="shops">
@@ -63,7 +64,10 @@
   </div>
 </div>
 <script>
-  var ja = (navigator.language || "").toLowerCase().indexOf("ja") === 0;
+  var p = new URLSearchParams(location.search).get("lang");
+  var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ""];
+  var ja = p ? p === "ja" : langs.some(function (l) { return (l || "").toLowerCase().indexOf("ja") === 0; });
+  document.getElementById("sw").innerHTML = ja ? '<a href="?lang=en">English</a>' : '<a href="?lang=ja">日本語</a>';
   document.documentElement.lang = ja ? "ja" : "en";
   if (!ja) document.getElementById("shops").style.display = "none";
   document.querySelectorAll("[data-ja]").forEach(function (el) {
